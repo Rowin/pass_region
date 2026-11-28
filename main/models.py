@@ -104,7 +104,7 @@ class CardPayment(models.Model):
         indexes = [models.Index(fields=["checkout_intent_id"])]
 
     payment_created_at = models.DateTimeField(
-        _("Date de création"), default=timezone.now()
+        _("Date de création"), default=timezone.now
     )
     checkout_intent_id = models.fields.CharField(
         unique=True, help_text=_("Identifiant technique du paiement chez HelloAsso")
